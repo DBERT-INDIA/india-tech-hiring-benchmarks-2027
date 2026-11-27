@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "India Tech Hiring, Salaries & AI Engineering Benchmarks 2026"
+message: "If you use this dataset, please cite DBERT Labs (https://dbert.in)."
+authors:
+  - name: "DBERT Engineering & Research Team"
+url: "https://dbert.in"
+license: "CC-BY-4.0"
